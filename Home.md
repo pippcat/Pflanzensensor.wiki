@@ -2,3 +2,11 @@
 
 Es gibt verschiedene Unterseiten:
 
+- [[Quellcode|Quellcode]]
+  - [[Erklärungen|Erklaerungen]]
+  - [[Software aktualisieren|Update]]
+  - [[externe Bibliotheken|externe_Bibliotheken]]
+- [[Hardware|Hardware]]
+  - [[Bauteile|Bauteile]]
+  - [[Schaltplan|Schaltplan]]
+
