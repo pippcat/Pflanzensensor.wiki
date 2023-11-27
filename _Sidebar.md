@@ -1,4 +1,7 @@
 - [[Quellcode|Quellcode]]
-  - [[Software des Pflanzensensors aktualisieren|Update]]
+  - [[Erklärungen|Erklaerungen]]
+  - [[Software aktualisieren|Update]]
+  - [[externe Bibliotheken|externe_Bibliotheken]]
 - [[Hardware|Hardware]]
   - [[Bauteile|Bauteile]]
+  - [[Schaltplan|Schaltplan]]
