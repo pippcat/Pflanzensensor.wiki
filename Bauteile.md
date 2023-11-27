@@ -1,24 +1,50 @@
 # Bauteile
 
-*(Preise recherchiert am 15.10.2023)*
-
 ## Basisausstattung
 
-* [NodeMCU / ESP8266](https://www.amazon.de/AZDelivery-NodeMCU-ESP8266-ESP-12E-Development/dp/B0754LZ73Z/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2R1E6LL9WLQA0&keywords=nodemcu&qid=1697395604&sprefix=nodemc%2Caps%2C161&sr=8-3) : 4,40€
-* [Bodenfeuchtesensor](https://www.amazon.de/KeeYees-Bodenfeuchtesensor-Kapazitive-Hygrometer-Feuchtigkeitssensor/dp/B07R174TM1/ref=sr_1_5?crid=SBQ62PDCTU01&keywords=soil+moisture+sensor&qid=1697395580&sprefix=soil+mo%2Caps%2C177&sr=8-5) : 2,66€
-* [LED Ampel](https://www.amazon.de/AZDelivery-Creative-Mini-Ampel-kompatibel-Arduino/dp/B086V33MST/ref=sr_1_5?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=18271JP3Z0QGQ&keywords=led%2Bampel&qid=1697396050&sprefix=led%2Bampel%2Caps%2C138&sr=8-5&th=1) : 1,30€
+(dies ist die Basisausstattung des Pflanzensensors, diese benötigst du auf jeden Fall!)
 
-## Mit Lichtsensor
+* [NodeMCU / ESP8266](https://www.amazon.de/AZDelivery-NodeMCU-ESP8266-ESP-12E-Development/dp/B0754LZ73Z/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2R1E6LL9WLQA0&keywords=nodemcu&qid=1697395604&sprefix=nodemc%2Caps%2C161&sr=8-3) (4,40€): Dieser Mikrocontroller ist das Herz des Pflanzensensors. Er ist günstig und spricht WLAN, genau was wir benötigen.
+* [Bodenfeuchtesensor](https://www.amazon.de/KeeYees-Bodenfeuchtesensor-Kapazitive-Hygrometer-Feuchtigkeitssensor/dp/B07R174TM1/ref=sr_1_5?crid=SBQ62PDCTU01&keywords=soil+moisture+sensor&qid=1697395580&sprefix=soil+mo%2Caps%2C177&sr=8-5) (2,66€): ein kapazitiver Bodenfeuchtesensor welcher in die Erde gesteckt wird und vom Mikrocontroller als Analogsensor ausgelesen wird
 
-* [Analogmultiplexer](https://www.amazon.de/DEWIN-Electronic-Components-CD4051BE-Multiplexer/dp/B09LHTSPX9/ref=sr_1_6?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3OFK7TJC628KS&keywords=4051+multiplexer&qid=1697395708&sprefix=4051+multiplexer%2Caps%2C126&sr=8-6) : 0,69€
-* [Lichtsensor](https://www.amazon.de/AZDelivery-KY-018-Widerstand-Resistor-Arduino/dp/B07ZYXHF3C/ref=sr_1_7?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=lichtsensor&qid=1697395989&sr=8-7&th=1): 1,50€
+## Erweiterungen
 
-## Mit Luchtfeuchte- und Lufttemperatursensor
+### LED Ampel
 
-* [DHT11](https://www.amazon.de/AZDelivery-KY-015-DHT-Temperatursensor-Modul/dp/B089W7CJL4/ref=sr_1_4?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1GPKR532WG8V6&keywords=dht11&qid=1697396131&sprefix=dht1%252Caps%252C144&sr=8-4) : 2,40€
-* oder [DHT22](https://www.amazon.de/AZDelivery-Temperatursensor-Luftfeuchtigkeitssensor-Platine-Arduino/dp/B078SVZB1X/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1S01332PVGW32&keywords=dht22&qid=1700151846&sprefix=dht22%2Caps%2C154&sr=8-3&th=1) : 9,49€
+* [LED Ampel](https://www.amazon.de/AZDelivery-Creative-Mini-Ampel-kompatibel-Arduino/dp/B086V33MST/ref=sr_1_5?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=18271JP3Z0QGQ&keywords=led%2Bampel&qid=1697396050&sprefix=led%2Bampel%2Caps%2C138&sr=8-5&th=1) (1,30€): eine fertige LED Ampel auf ihrem eigenen kleinen Board. Sie wird benutzt um dir auf einen Blick anzuzeigen, ob die Bodenfeuchte deiner Pflanze in Ordnung ist oder nicht. Du kannst natürlich auch drei einzelne LEDs jeweils mit einem 200-1000 Ohm Widerstand verlöten wenn dir das lieber ist.
+
+### Helligkeitssensor
+
+* [Helligkeitssensor](https://www.amazon.de/AZDelivery-KY-018-Widerstand-Resistor-Arduino/dp/B07ZYXHF3C/ref=sr_1_7?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&keywords=lichtsensor&qid=1697395989&sr=8-7&th=1) (1,50€): dies ist ein Fotowiderstand und er misst die Helligkeit
+* [Analogmultiplexer](https://www.amazon.de/DEWIN-Electronic-Components-CD4051BE-Multiplexer/dp/B09LHTSPX9/ref=sr_1_6?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3OFK7TJC628KS&keywords=4051+multiplexer&qid=1697395708&sprefix=4051+multiplexer%2Caps%2C126&sr=8-6) (0,69€): der Mikrocontroller hat nur einen analogen Eingang. Wenn du den Bodenfeuchte- und den Helligkeitssensor verwenden möchtest (oder noch mehr Bodenfeuchtesensoren anschließen willst) brauchst du diesen kleinen Multiplexerchip. Er ermöglicht es, bis zu 8 Analogsensoren an dem einen Analogeingang des Pflanzensensors zu verwenden.
+
+
+### DHT Luchtfeuchte- und Lufttemperatursensor
+
+* [DHT11](https://www.amazon.de/AZDelivery-KY-015-DHT-Temperatursensor-Modul/dp/B089W7CJL4/ref=sr_1_4?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1GPKR532WG8V6&keywords=dht11&qid=1697396131&sprefix=dht1%252Caps%252C144&sr=8-4) (2,40€): der DHT11 Luftfeuchte- und -temperatursensor ist günstig, reagiert aber nicht so schnell auf Änderungen und misst nicht so genau wie sein großer Bruder der DHT22
+* [DHT22](https://www.amazon.de/AZDelivery-Temperatursensor-Luftfeuchtigkeitssensor-Platine-Arduino/dp/B078SVZB1X/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1S01332PVGW32&keywords=dht22&qid=1700151846&sprefix=dht22%2Caps%2C154&sr=8-3&th=1) (9,49€): der DHT22-Sensor kann auch Luftfeuchte und -temperatur messen. Er kostet mehr als der DHT11, misst aber schneller und genauer.
 
 ## Mit Display
 
 * [1 Zoll OLED Display](https://www.amazon.de/APKLVSR-Bildschirm-Anzeigemodul-IIC-Bildschirm-kompatibel/dp/B0CFFK32S8/ref=sr_1_4?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2ZN5Q7U84U4GL&keywords=oled%2Barduino&qid=1697396260&sprefix=oled%2Barduino%2Caps%2C176&sr=8-4&th=1) : 4,33€
+
+## fertige Leiterplatte vom Fabmobil
+
+Wenn du eine fertige Leiterplatte vom Fabmobil bekommen hast, sollten folgende Bauteile verbaut sein:
+- ESP8266
+- Bodenfeuchtesensor
+- Helligkeitssensor
+- DHT Luftfeuchte- und -temperatursensor
+- Display
+- LED Ampel
+
+Unser PCB hat verschiedene Erweiterungsports. Du kannst bis zu 6 weitere Analogsensoren und bis zu drei weitere Digitalsensoren anschließen.
+
+## Selbstgebauter Pflanzensensor
+
+*(Preise recherchiert am 15.10.2023)*
+
+Wenn du den Pflanzensensor selbst nachbauen möchtest findest du hier die Teile die verwendet werden können.
+
+
 
