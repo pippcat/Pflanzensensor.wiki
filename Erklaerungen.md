@@ -1,11 +1,11 @@
 # Erklärungen
 
-Der Quellcode ist modularisiert. Folgendes ist in den unterschiedlichen Dateien zu finden:
+Der Quellcode ist der Übersichtlichkeit halber modularisiert. Wir haben versucht, alles gut zu kommentieren und hoffen, dass der Quellcode mehr oder minder selbsterklärend ist. Folgendes ist in den unterschiedlichen Dateien zu finden:
 
 | Dateiname | Inhalt |
 |-----------|--------|
 | Pflanzensensor.ino | Hauptdatei. Diese muss in der Arduino IDE geöffnet werden und läd alle anderen Dateien nach. |
-| Configuration.h | Konfigurationsdatei: hier werden alle Einstellungen zu den Modulen usw getätigt. |
+| [[Configuration.h]] | Konfigurationsdatei: hier werden alle Einstellungen zu den Modulen usw getätigt. |
 | modul_bodenfeuchte.h | Code für das Bodenfeuchte-Modul. |
 | modul_dht.h | Code für das Lufttemperatur und -feuchte-Modul. |
 | modul_display.h | Code für das Display-Modul. |
