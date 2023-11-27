@@ -2,6 +2,8 @@
 
 Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](Update#arduino-ide) oder mit dem [Platform.io Plugin in VSCode](Update#vscode-und-platformio) aktualisiert werden. Diese Seite erklärt, wie es funktioniert.
 
+----
+
 ## Arduino IDE
 
 ### Entwicklungsumgebung vorbereiten
@@ -27,6 +29,8 @@ Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](Update#ard
 - Pflanzensensor per USB an den PC anschließen
 - in der Arduino IDE unter `Werkzeuge` und `Port` den richtigen Port auswählen
 - in der Arduino IDE den Hochladen Button klicken
+
+----
 
 ## VSCode und platform.io
 
