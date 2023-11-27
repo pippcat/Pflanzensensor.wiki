@@ -1,5 +1,7 @@
 # Software des Pflanzensensors aktualisieren
 
+Der Quellcode des Pflanzensensors kann entweder mit der Arduino-IDE oder mit dem Platform.io Plugin in VSCode aktualisiert werden. Diese Seite erklärt, wie es funktioniert.
+
 ## Arduino IDE
 
 ### Entwicklungsumgebung vorbereiten
@@ -12,7 +14,7 @@
 - Boardverwalter schließen
 - unter `Werkzeuge` erst `Board: Arduino Uno` dann `ESP8266 Boards` und dann `Generic ESP8266 Module` auswählen
 - Den [Quellcode](https://github.com/pippcat/Pflanzensensor/releases) herunterladen und entpacken.
-- `Pflanzensensor.ino` in der Arduino IDE öffnen (Achtung: der Ordner, in der die `Pflanzensensor.ino`-Datei liegt muss auch Pflanzensensor heißen, sonst beschwert sich die IDE)
+- `Pflanzensensor.ino` im `Pflanzensensor`-Verzeichnis in der Arduino IDE öffnen 
 
 ### Anpassungen vornehmen
 
@@ -28,4 +30,25 @@
 
 ## VSCode und platform.io
 
-.. kommt bald .. 
+### Entwicklungsumgebung vorbereiten
+
+- [VSCode](https://code.visualstudio.com/Download) herunterladen, installieren und öffnen
+- Im Erweiterungsmanager folgende Erweiterungen suchen und installieren:
+  - PlatformIO IDE (dauert ein wenig und danach muss VSCode 1x neu gestartet werden)
+  - C/C++
+- Den [Quellcode](https://github.com/pippcat/Pflanzensensor/releases) herunterladen und entpacken.
+- Das entpackte Verzeichnis im VSCode öffnen
+
+### Anpassungen vornehmen
+
+- die `Configuration.h`-Datei in VSCode öffnen und die Einstellungen überprüfen:
+ - Module entsprechend (de)aktivieren
+ - WLAN Einstellungen (SSID und Passwort)
+
+### Kompilieren und hochladen
+
+- Pflanzensensor per USB an den PC anschließen
+- in VSCode den PlatformIO-Tab öffnen
+- Unter `Project Tasks` den `Default`-Ordner öffnen und `Upload` klicken
+
+
