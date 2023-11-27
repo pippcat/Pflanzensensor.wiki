@@ -1,5 +1,3 @@
-# Bauteile
-
 Diese Seite ist nur relevant, wenn du den Pflanzensensor selbst nachbauen möchtest. Du kannst dir die Module des Sensors so zusammen kombinieren, wie du es brauchst. Links, Preise und Erklärungen findest du hier.
 
 Hast du einen fertigen Sensor vom Fabmobil bekommen sind schon alle Bauteile die du benötigst auf der Platine. Unter [Erweiterungen] kannst du nachlesen, welche Erweiterungen du deinem Sensor noch anbauen kannst.
