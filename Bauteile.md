@@ -28,7 +28,7 @@ Dies ist die Basisausstattung des Pflanzensensors, diese benötigst du auf jeden
 * [DHT11](https://www.amazon.de/AZDelivery-KY-015-DHT-Temperatursensor-Modul/dp/B089W7CJL4/ref=sr_1_4?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1GPKR532WG8V6&keywords=dht11&qid=1697396131&sprefix=dht1%252Caps%252C144&sr=8-4) (2,40€): der DHT11 Luftfeuchte- und -temperatursensor ist günstig, reagiert aber nicht so schnell auf Änderungen und misst nicht so genau wie sein großer Bruder der DHT22
 * [DHT22](https://www.amazon.de/AZDelivery-Temperatursensor-Luftfeuchtigkeitssensor-Platine-Arduino/dp/B078SVZB1X/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1S01332PVGW32&keywords=dht22&qid=1700151846&sprefix=dht22%2Caps%2C154&sr=8-3&th=1) (9,49€): der DHT22-Sensor kann auch Luftfeuchte und -temperatur messen. Er kostet mehr als der DHT11, misst aber schneller und genauer.
 
-## Display
+### Display
 
 * [1 Zoll OLED Display](https://www.amazon.de/APKLVSR-Bildschirm-Anzeigemodul-IIC-Bildschirm-kompatibel/dp/B0CFFK32S8/ref=sr_1_4?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2ZN5Q7U84U4GL&keywords=oled%2Barduino&qid=1697396260&sprefix=oled%2Barduino%2Caps%2C176&sr=8-4&th=1) (4,33€): ein kleines Display um die Messwerte deines Sensors anzuzeigen
 
