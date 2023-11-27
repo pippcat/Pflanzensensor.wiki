@@ -1,6 +1,6 @@
 # Software des Pflanzensensors aktualisieren
 
-Der Quellcode des Pflanzensensors kann entweder mit der Arduino-IDE oder mit dem Platform.io Plugin in VSCode aktualisiert werden. Diese Seite erklärt, wie es funktioniert.
+Der Quellcode des Pflanzensensors kann entweder mit der [Arduino-IDE](https://github.com/pippcat/Pflanzensensor/wiki/Update#arduino-ide) oder mit dem [Platform.io Plugin in VSCode](https://github.com/pippcat/Pflanzensensor/wiki/Update#arduino-ide) aktualisiert werden. Diese Seite erklärt, wie es funktioniert.
 
 ## Arduino IDE
 
