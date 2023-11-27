@@ -1,7 +1,7 @@
 - [[Quellcode|Quellcode]]
   - [[Erklärungen|Erklaerungen]]
   - [[Software aktualisieren|Update]]
-  - [[externe_Bibliotheken|externe Bibliotheken]]
+  - [[externeBibliotheken|externe_Bibliotheken]]
 - [[Hardware|Hardware]]
   - [[Bauteile]]
   - [[Schaltplan]]
