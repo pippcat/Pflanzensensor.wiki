@@ -1,8 +1,14 @@
 # Bauteile
 
+Diese Seite ist nur relevant, wenn du den Pflanzensensor selbst nachbauen möchtest. Du kannst dir die Module des Sensors so zusammen kombinieren, wie du es brauchst. Links, Preise und Erklärungen findest du hier.
+
+Hast du einen fertigen Sensor vom Fabmobil bekommen sind schon alle Bauteile die du benötigst auf der Platine. Unter [Erweiterungen] kannst du nachlesen, welche Erweiterungen du deinem Sensor noch anbauen kannst.
+
+Alle Preise wurden am 15.10.2023 recherchiert.
+
 ## Basisausstattung
 
-(dies ist die Basisausstattung des Pflanzensensors, diese benötigst du auf jeden Fall!)
+Dies ist die Basisausstattung des Pflanzensensors, diese benötigst du auf jeden Fall!
 
 * [NodeMCU / ESP8266](https://www.amazon.de/AZDelivery-NodeMCU-ESP8266-ESP-12E-Development/dp/B0754LZ73Z/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2R1E6LL9WLQA0&keywords=nodemcu&qid=1697395604&sprefix=nodemc%2Caps%2C161&sr=8-3) (4,40€): Dieser Mikrocontroller ist das Herz des Pflanzensensors. Er ist günstig und spricht WLAN, genau was wir benötigen.
 * [Bodenfeuchtesensor](https://www.amazon.de/KeeYees-Bodenfeuchtesensor-Kapazitive-Hygrometer-Feuchtigkeitssensor/dp/B07R174TM1/ref=sr_1_5?crid=SBQ62PDCTU01&keywords=soil+moisture+sensor&qid=1697395580&sprefix=soil+mo%2Caps%2C177&sr=8-5) (2,66€): ein kapazitiver Bodenfeuchtesensor welcher in die Erde gesteckt wird und vom Mikrocontroller als Analogsensor ausgelesen wird
@@ -24,27 +30,7 @@
 * [DHT11](https://www.amazon.de/AZDelivery-KY-015-DHT-Temperatursensor-Modul/dp/B089W7CJL4/ref=sr_1_4?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1GPKR532WG8V6&keywords=dht11&qid=1697396131&sprefix=dht1%252Caps%252C144&sr=8-4) (2,40€): der DHT11 Luftfeuchte- und -temperatursensor ist günstig, reagiert aber nicht so schnell auf Änderungen und misst nicht so genau wie sein großer Bruder der DHT22
 * [DHT22](https://www.amazon.de/AZDelivery-Temperatursensor-Luftfeuchtigkeitssensor-Platine-Arduino/dp/B078SVZB1X/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1S01332PVGW32&keywords=dht22&qid=1700151846&sprefix=dht22%2Caps%2C154&sr=8-3&th=1) (9,49€): der DHT22-Sensor kann auch Luftfeuchte und -temperatur messen. Er kostet mehr als der DHT11, misst aber schneller und genauer.
 
-## Mit Display
+## Display
 
-* [1 Zoll OLED Display](https://www.amazon.de/APKLVSR-Bildschirm-Anzeigemodul-IIC-Bildschirm-kompatibel/dp/B0CFFK32S8/ref=sr_1_4?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2ZN5Q7U84U4GL&keywords=oled%2Barduino&qid=1697396260&sprefix=oled%2Barduino%2Caps%2C176&sr=8-4&th=1) : 4,33€
-
-## fertige Leiterplatte vom Fabmobil
-
-Wenn du eine fertige Leiterplatte vom Fabmobil bekommen hast, sollten folgende Bauteile verbaut sein:
-- ESP8266
-- Bodenfeuchtesensor
-- Helligkeitssensor
-- DHT Luftfeuchte- und -temperatursensor
-- Display
-- LED Ampel
-
-Unser PCB hat verschiedene Erweiterungsports. Du kannst bis zu 6 weitere Analogsensoren und bis zu drei weitere Digitalsensoren anschließen.
-
-## Selbstgebauter Pflanzensensor
-
-*(Preise recherchiert am 15.10.2023)*
-
-Wenn du den Pflanzensensor selbst nachbauen möchtest findest du hier die Teile die verwendet werden können.
-
-
+* [1 Zoll OLED Display](https://www.amazon.de/APKLVSR-Bildschirm-Anzeigemodul-IIC-Bildschirm-kompatibel/dp/B0CFFK32S8/ref=sr_1_4?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2ZN5Q7U84U4GL&keywords=oled%2Barduino&qid=1697396260&sprefix=oled%2Barduino%2Caps%2C176&sr=8-4&th=1) (4,33€): ein kleines Display um die Messwerte deines Sensors anzuzeigen
 
